@@ -459,7 +459,7 @@ def run_anfis_optimization(dataset_path=None, test_size=0.2, val_size=0.1):
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     report_file = f"ANFIS_PRO_97_Report_{timestamp}.txt"
     
-    with open(report_file, 'w') as f:
+    with open(report_file, 'w', encoding='utf-8') as f:
         f.write("="*60 + "\n")
         f.write("🚀 ANFIS PRO - 97% PERFORMANCE REPORT\n")
         f.write("="*60 + "\n\n")

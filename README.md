@@ -44,6 +44,12 @@ python src/anfis_optimized.py --dataset data/dataset_corrigido_20260225_004659.c
 python scripts/test_anfis.py
 ```
 
+## Run the automated tests
+
+```bash
+python -m unittest discover -s tests
+```
+
 ## Notes
 
 - The code uses an optimized ANFIS with K-means initialization, adaptive learning rate, momentum, and ensemble voting.
