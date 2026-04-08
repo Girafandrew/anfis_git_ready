@@ -1,19 +1,3 @@
-"""
-🚀 ANFIS OTIMIZADO PRO - 97% PERFORMANCE
-Dataset: CICIoMT2024 - Detecção de Spoofing IoT
-
-🎯 MELHORIAS IMPLEMENTADAS:
-✅ Inicialização inteligente com K-means
-✅ Learning rate adaptativo com decay
-✅ Mais regras fuzzy (8-12 regras)
-✅ Regularização L2 forte
-✅ Momentum para aceleração
-✅ Early stopping melhorado
-✅ Validação cruzada stratificada
-✅ Ensemble de modelos ANFIS
-✅ Feature engineering avançado
-✅ Threshold otimizado dynamicamente
-"""
 
 import pandas as pd
 import numpy as np
